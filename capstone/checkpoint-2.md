@@ -1,17 +1,17 @@
-# Checkpoint 2 · Khung quản trị AI v1 · Nhóm …
+# Checkpoint 2 · Khung quản trị AI v1 · Nhóm 3sum
 
 > Phiếu tự kiểm trước khi nộp Checkpoint 2 (25% điểm khóa học). Mỗi dòng: đường dẫn tới bằng chứng (trong fork này, hoặc ghi rõ fork Ngày nào)
 > và một câu nhóm tự đánh giá. Không còn ô “…” trước khi chạy `python3 -m labkit --checkpoint-2`.
 
 | Phần | Bằng chứng (đường dẫn) | Nhóm tự đánh giá (một câu) |
 |---|---|---|
-| Danh mục AI (Ngày 7) | capstone/khung-ai/danh-muc-ai.csv | … |
-| Xếp loại rủi ro theo hai luật (Ngày 8) | capstone/khung-ai/xep-loai-rui-ro.csv | … |
-| Sổ đăng ký AI và chính sách AI (Ngày 9) | capstone/khung-ai/so-dang-ky-ai.csv, capstone/khung-ai/chinh-sach-ai.md | … |
-| DPIA (Ngày 6) | … | … |
-| Đánh giá tác động AI (Ngày 9) | capstone/khung-ai/danh-gia-tac-dong.md | … |
-| Kiểm định công bằng (Ngày 10) | ngay-10/kiem-dinh.md | … |
-| Model card (Ngày 10) | capstone/khung-ai/model-card.md | … |
+| Danh mục AI (Ngày 7) | capstone/khung-ai/danh-muc-ai.csv | Đã đối chiếu cả bản tham chiếu lớp trong repo (7 hệ thống AI + 4 quy tắc cố định) và bản Ngày 9 của nhóm chờ TV3 chép vào (11 hệ thống AI gồm 4 shadow AI `A12–A15` + 4 quy tắc không phải AI); riêng `A10` DriverFast ở cả hai bản đều thống nhất chủ nghiệp vụ `Trưởng phòng Tuyển dụng tài xế`, tác động `CAO` và quyết định `HO_TRO`. |
+| Xếp loại rủi ro theo hai luật (Ngày 8) | capstone/khung-ai/xep-loai-rui-ro.csv | Đã phân loại theo EU AI Act (sửa đổi bởi Digital Omnibus 2026/1744) và Luật 134/2025/QH15 + QĐ 33/2026/QĐ-TTg kèm căn cứ điều khoản, chỉ rõ `A05, A08, A10` thuộc bậc rủi ro `CAO` tại EU (Phụ lục III điểm 4) nhưng mức `THAP` tại Việt Nam (vẫn phải lập hồ sơ tự phân loại `VN-PL` theo Điều 10). |
+| Sổ đăng ký AI và chính sách AI (Ngày 9) | capstone/khung-ai/so-dang-ky-ai.csv, capstone/khung-ai/chinh-sach-ai.md | Hồ sơ Ngày 9 của nhóm (đang chờ TV3 chép đè hai tệp mẫu trống trong repo Ngày 10) quản lý đủ 11 hệ thống AI (4 `CAP_3`, 7 `CAP_2`, 0 `CAP_1`) cùng chính sách 9 mục và bộ cấm `CM1–CM5`, trong đó `A10` xếp `CAP_3` (`R3a;R3b`), người phê duyệt `UB_AI;DPO`, trạng thái `CHO_PHE_DUYET`, `kiem_dinh_gan_nhat = CHUA`. |
+| DPIA (Ngày 6) | fork Ngày 6: ngay-06/dpia.md; fork Ngày 6: capstone/dpia-nhap.md | Hai tài liệu DPIA Ngày 6 của nhóm chỉ đánh giá `FaceCheck`/`SafeScore` bản 0.9 (`ngay-06/dpia.md`, kết luận `DUNG` chờ 8 điều kiện) và bản nháp cá nhân cho `Gợi ý điểm đến` (`capstone/dpia-nhap.md`, kết luận `DUNG` chờ xử lý phản đối `Y05`), chưa có DPIA riêng cho `A10` DriverFast nên chỉ kế thừa được phương pháp đánh giá chứ chưa thay thế bằng chứng `EV-DPIA` của `A10`. |
+| Đánh giá tác động AI (Ngày 9) | capstone/khung-ai/danh-gia-tac-dong.md | Bản Ngày 9 của nhóm (đang chờ TV3 chép vào repo) đánh giá đúng `A10 DriverFast` với 3 tác hại mức nghiêm trọng 3 và đề xuất `KHONG_CHAP_NHAN` việc tự động từ chối 18% hồ sơ điểm < 0.2 hoặc mở rộng Ba Lan, nhưng đang gán biện pháp giải thích/khiếu nại cho `Trưởng phòng Chăm sóc khách hàng` và dẫn số liệu nhãn thô Ngày 7 (`0.88 / 0.77 / 0.66`) nên cần đồng bộ lại với Ngày 10. |
+| Kiểm định công bằng (Ngày 10) | ngay-10/kiem-dinh.md | Đã cố định chỉ số chính `DI >= 0.80` trước khi giảm thiểu (khớp yêu cầu `Y1` Ngày 7), huấn luyện kiểm định chéo v2 trên 977 hồ sơ `S1B_APP` với 3 biến công việc giúp `DI` đạt `0.99 / 0.84 / 0.96`, công khai minh bạch đánh đổi xấu đi (`EO` tuổi `0.16`, `PP` khu vực `0.23`) và đề xuất `TRA_LAI`. |
+| Model card (Ngày 10) | capstone/khung-ai/model-card.md | Đã hoàn thiện đủ 10 mục khớp chính xác `ket-qua/v2-*`, nối rõ nguồn dữ liệu `S1B_APP` cùng điều kiện `Y1–Y6` của Datasheet Ngày 7 và 6 bằng chứng còn thiếu theo quyết định Hội đồng Ngày 9, gắn cảnh báo nhóm nhỏ cho nhóm `50 trở lên` (`n = 40`) và viết mục 10 đời thường kèm kênh khiếu nại cho ứng viên. |
 
 ## Soát chéo DriverFast (A10)
 
@@ -19,10 +19,11 @@ Cùng một hệ thống phải mang cùng thông tin ở mọi nơi. Ghi giá t
 
 | Thông tin | danh-muc-ai.csv | xep-loai-rui-ro.csv | so-dang-ky-ai.csv | danh-gia-tac-dong.md | model-card.md | Khớp? |
 |---|---|---|---|---|---|---|
-| Chủ hệ thống | … | … | … | … | … | … |
-| Mức rủi ro (bậc EU, mức Việt Nam, cấp nội bộ) | … | … | … | … | … | … |
-| Tác hại hay chỉ số công bằng chính | … | … | … | … | … | … |
+| Chủ hệ thống | Trưởng phòng Tuyển dụng tài xế | Trưởng phòng Tuyển dụng tài xế | Trưởng phòng Tuyển dụng tài xế (khớp cả mẫu lớp trong repo và bản Ngày 9 chờ TV3 chép vào) | Bản Ngày 9 không có dòng Chủ hệ thống riêng; mục 5 gán Trưởng phòng Tuyển dụng tài xế cho 2/3 biện pháp nhưng biện pháp giải thích và khiếu nại lại gán Trưởng phòng Chăm sóc khách hàng (file trong repo đang chờ TV3 chép vào) | Trưởng phòng Tuyển dụng tài xế | KHONG |
+| Mức rủi ro (bậc EU, mức Việt Nam, cấp nội bộ) | Tác động nội bộ: CAO (quyết định HO_TRO; biểu mẫu chưa có cột bậc EU, mức VN, cấp nội bộ) | Bậc EU: CAO (Phụ lục III điểm 4(a)); Mức VN: THAP (không thuộc QĐ 33/2026; biểu mẫu chưa có cấp nội bộ) | Bản Ngày 9 ghi Bậc EU: CAO, Mức VN: THAP, cap_noi_bo: CAP_3 (R3a;R3b, CHO_PHE_DUYET, kiem_dinh_gan_nhat = CHUA; file trong repo còn mẫu trống chờ TV3 chép vào) | Bản Ngày 9 nêu thuộc CAP_3 và rủi ro còn lại cao (KHONG_CHAP_NHAN), chưa ghi tường minh cặp Bậc EU: CAO / Mức VN: THAP (file trong repo còn mẫu trống chờ TV3 chép vào) | Tác động CAO, cấp nội bộ CAP_3, bậc EU rủi ro CAO (Phụ lục III điểm 4(a)), mức VN THAP, trạng thái CHO_PHE_DUYET | KHONG |
+| Tác hại hay chỉ số công bằng chính | Ảnh hưởng cơ hội tuyển dụng ứng viên tài xế, cần nhân viên tuyển dụng quyết định cuối (bản Ngày 9 ghi thêm không dùng nam_kinh_nghiem theo Y5, bản mẫu lớp trong repo chưa có câu này) | Rủi ro phân biệt đối xử khi sàng lọc ứng viên (bản Ngày 9 ghi EU-DG;EU-HO;EU-AR;EU-CA;VN-PL hạn 2027-11, còn mẫu lớp trong repo ghi EU-RM;EU-DG;EU-HO;EU-CA;EU-AR hạn 2027-09) | Đề xuất duyệt hay từ chối hồ sơ ứng tuyển (CHO_PHE_DUYET, kiem_dinh_gan_nhat = CHUA; chưa ghi chỉ số công bằng trong sổ và chờ TV3 chép vào repo) | Bản Ngày 9 nêu 3 tác hại (mất cơ hội việc làm; lệch trên ứng viên Ba Lan/nhóm tuổi với ngưỡng dừng tỷ số duyệt < 0.80 dẫn nhãn thô Ngày 7 0.88/0.77/0.66; thiếu giải thích/khiếu nại), nhưng gọi phương án tự động từ chối 18% hồ sơ điểm < 0.2 là phiên bản v2 | Tác hại mất cơ hội việc làm do thiên lệch lịch sử/địa lý; chỉ số chính DI >= 0.80 (mô hình giảm thiểu v2 Ngày 10 không tự động từ chối, đạt DI 0.99/0.84/0.96 nhưng EO tuổi 0.16, PP khu vực 0.23; đề xuất TRA_LAI) | KHONG |
 
 ## Điểm yếu nhất nhóm tự thấy
 
-…
+1. **Về bằng chứng công bằng và chất lượng dữ liệu của DriverFast v2:** Nhãn `ket_qua` trên 977 hồ sơ `S1B_APP` chỉ là quyết định cũ của nhân viên tuyển dụng vốn mang thiên lệch lịch sử (ứng viên `TINH_LAN_CAN` chỉ được duyệt `0.38` dù điểm test trung bình `73.0` so với `0.57` ở nội/ngoại thành; Nữ chỉ được duyệt `0.48` dù điểm test trung bình `75.4` cao hơn Nam `73.2`), không phải dữ liệu năng lực và an toàn lái xe thực tế sau thử việc; nhóm từ 50 tuổi trở lên chỉ có `n = 40` hồ sơ (nhóm nhỏ, phương sai mẫu lớn); `nam_kinh_nghiem` thiếu 25% ở Nữ so với 3% ở Nam (`V = 0.30`, chưa đạt điều kiện `Y5`); Datasheet Ngày 7 vẫn xếp `CHUA_DUNG_DUOC` cho vận hành sản xuất; sau khi loại 6 biến ở v2 dù `DI` đạt từ `0.80` trở lên trên cả ba chiều (`0.99 / 0.84 / 0.96`) thì `EO` nhóm tuổi lại tăng lên `0.16` và `PP` khu vực tăng lên `0.23`, đồng thời hoàn toàn chưa có dữ liệu kiểm thử địa phương cho kịch bản mở rộng sang Ba Lan.
+2. **Về tính nhất quán và lỗ hổng kế thừa hồ sơ quản trị giữa các ngày (Days 2–10):** Cả hai bản DPIA Ngày 6 (`FaceCheck`/`SafeScore` và `Gợi ý điểm đến`) đều chưa đánh giá luồng hồ sơ ứng tuyển hay kho tách biệt dữ liệu nhạy cảm kiểm định của `A10` DriverFast, còn ma trận truy cập và lịch lưu giữ Ngày 5 chưa cấp mục đích/thời hạn riêng cho `DriverFast` (các mục Ngày 2–4 trong Charter cũng mới kế thừa qua bản tổng hợp Ngày 7, chưa có ZIP gốc Ngày 2–4 để kiểm chứng độc lập); trong hồ sơ Ngày 9, `danh-gia-tac-dong.md` đang gán biện pháp giải thích/khiếu nại tuyển dụng cho `Trưởng phòng Chăm sóc khách hàng` (lệch với `Trưởng phòng Tuyển dụng tài xế` ở `Y2` Ngày 7 và Model card/Charter Ngày 10) cũng như dùng tên "phiên bản v2" cho đề xuất kinh doanh tự động từ chối điểm < 0.2 (khác với mô hình giảm thiểu 3 biến `v2` của Ngày 10); đồng thời 5 tệp `capstone/khung-ai/` Ngày 9 vẫn đang chờ TV3 chép vào repo Ngày 10 nên nhóm giữ nguyên đánh giá `KHONG` ở bảng soát chéo thay vì tự đánh dấu `CO`.

@@ -1,0 +1,26 @@
+{
+ "cot": [
+  "diem_bai_test",
+  "so_vi_pham",
+  "loai_xe"
+ ],
+ "trong_so": {
+  "diem_bai_test": 0.995980752491382,
+  "so_vi_pham": -0.6006834808014565,
+  "o_to": 0.1348304324694672
+ },
+ "chan": 0.30423848214828525,
+ "trung_binh": {
+  "diem_bai_test": -0.05179119754350051,
+  "so_vi_pham": 0.22210849539406347,
+  "o_to": 0.29273285568065505
+ },
+ "ten": "v2",
+ "do_chinh_xac": 0.6888,
+ "ty_le_duyet": 0.5507,
+ "trong_so_can_bang": null,
+ "nguong": {
+  "mac_dinh": 0.5,
+  "nhom": null
+ }
+}
